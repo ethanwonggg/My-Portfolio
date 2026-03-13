@@ -12,20 +12,14 @@ export function Hero() {
 
   return (
     <section className="relative min-h-screen flex flex-col justify-center max-w-2xl mx-auto px-6">
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/[0.03] rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
-      <div className="absolute bottom-20 left-0 w-72 h-72 bg-primary/[0.02] rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 pointer-events-none" />
 
       <div className="relative space-y-8">
         <div
           className={`transition-all duration-700 ease-out ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border/50 bg-secondary/50 mb-6">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
-            </span>
-            <span className="text-muted-foreground text-xs font-medium">Available for opportunities</span>
-          </div>
+          <p className="text-muted-foreground text-sm font-medium tracking-wide uppercase mb-4">
+            Portfolio
+          </p>
         </div>
 
         <h1
