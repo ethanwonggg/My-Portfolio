@@ -17,7 +17,7 @@ const highlights = [
     icon: Rocket,
     title: "Shipping",
     description:
-      "Moving fast from idea to deployment — prototyping, iterating, and delivering.",
+      "Moving fast from idea to deployment: prototyping, iterating, and delivering.",
   },
 ];
 
@@ -36,7 +36,7 @@ export function About() {
         </p>
         <p className="text-muted-foreground leading-relaxed">
           Whether it&apos;s designing systems, writing code, or thinking
-          through user journeys — I care about craft at every level. I&apos;m
+          through user journeys, I care about craft at every level. I&apos;m
           always looking for the next challenge that pushes me to grow.
         </p>
       </div>

@@ -8,12 +8,12 @@ const socials = [
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/",
+    href: "https://www.linkedin.com/in/ethan-wong-981135331/",
     icon: Linkedin,
   },
   {
     label: "Email",
-    href: "mailto:hello@example.com",
+    href: "mailto:ethan888.wong@gmail.com",
     icon: Mail,
   },
 ];

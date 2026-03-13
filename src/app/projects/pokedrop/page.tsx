@@ -26,7 +26,7 @@ const features = [
   {
     icon: Bell,
     title: "Instant Notifications",
-    description: "Desktop notifications the moment new products are detected — never miss a restock.",
+    description: "Desktop notifications the moment new products are detected. Never miss a restock.",
   },
   {
     icon: Store,
@@ -36,7 +36,7 @@ const features = [
   {
     icon: Search,
     title: "Keyword Filters",
-    description: "Only get notified for specific sets — Prismatic Evolutions, ETB, Booster Box, UPC, and more.",
+    description: "Only get notified for specific sets like Prismatic Evolutions, ETB, Booster Box, UPC, and more.",
   },
   {
     icon: DollarSign,
@@ -45,8 +45,8 @@ const features = [
   },
   {
     icon: Timer,
-    title: "Customizable Intervals",
-    description: "Check every 30 seconds to 5 minutes — you control how aggressive the monitoring is.",
+    title: "Customisable Intervals",
+    description: "Check every 30 seconds to 5 minutes. You control how aggressive the monitoring is.",
   },
   {
     icon: ExternalLink,
@@ -74,7 +74,7 @@ const retailers = [
 
 const techStack = [
   { name: "Chrome Extension MV3", detail: "Manifest V3 architecture" },
-  { name: "Vanilla JavaScript", detail: "No frameworks — plain JS" },
+  { name: "Vanilla JavaScript", detail: "No frameworks, plain JS" },
   { name: "Chrome Storage API", detail: "Local data persistence" },
   { name: "Chrome Alarms API", detail: "Scheduled background checks" },
   { name: "Chrome Notifications API", detail: "Desktop alert system" },
@@ -83,19 +83,19 @@ const techStack = [
 const screenshots = [
   {
     src: "/projects/pokedrop/retailers.png",
-    alt: "PokeDrop — Retailers panel",
+    alt: "PokeDrop - Retailers panel",
     label: "Retailers",
     description: "Toggle which Australian retailers to monitor for restocks.",
   },
   {
     src: "/projects/pokedrop/keywords.png",
-    alt: "PokeDrop — Keywords panel",
+    alt: "PokeDrop - Keywords panel",
     label: "Keywords",
     description: "Filter by set name with quick-add buttons for popular products.",
   },
   {
     src: "/projects/pokedrop/settings.png",
-    alt: "PokeDrop — Settings panel",
+    alt: "PokeDrop - Settings panel",
     label: "Settings",
     description: "Scan interval, good value filter, notifications, and price range.",
   },
@@ -132,7 +132,7 @@ export default function PokeDrop() {
             className={`transition-all duration-700 ease-out ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
           >
             <div className="flex items-center gap-3 mb-4">
-              <span className="text-muted-foreground text-xs font-mono tabular-nums">2025</span>
+              <span className="text-muted-foreground text-xs font-mono tabular-nums">2026</span>
               <span className="w-px h-3 bg-border" />
               <span className="text-muted-foreground text-xs font-mono">Chrome Extension</span>
             </div>
@@ -205,7 +205,7 @@ export default function PokeDrop() {
           </p>
           <p className="text-muted-foreground leading-relaxed">
             Scalpers use bots and scripts to snatch up stock the moment it
-            appears. This extension levels the playing field — it monitors
+            appears. This extension levels the playing field. It monitors
             Australian retailers in the background and fires a desktop
             notification the second a new product is detected, so you can grab
             it before it&apos;s gone.
@@ -213,7 +213,7 @@ export default function PokeDrop() {
           <p className="text-muted-foreground leading-relaxed">
             Built entirely with vanilla JavaScript and Chrome&apos;s Manifest V3
             APIs, the extension stores everything locally on your device. No
-            accounts, no telemetry, no data collection — just fast, private
+            accounts, no telemetry, no data collection. Just fast, private
             restock alerts.
           </p>
         </div>
@@ -385,12 +385,12 @@ export default function PokeDrop() {
         </h2>
         <div className="rounded-xl border border-border/50 bg-secondary/30 p-6 font-mono text-sm">
           <div className="space-y-1 text-muted-foreground">
-            <p><span className="text-foreground">manifest.json</span> &mdash; Extension manifest (MV3)</p>
-            <p><span className="text-foreground">popup.html</span> &mdash; Extension popup UI</p>
-            <p><span className="text-foreground">popup.css</span> &mdash; Popup styles</p>
-            <p><span className="text-foreground">popup.js</span> &mdash; Popup logic</p>
-            <p><span className="text-foreground">background.js</span> &mdash; Service worker for monitoring</p>
-            <p><span className="text-foreground">icons/</span> &mdash; Extension icons (16–128px)</p>
+            <p><span className="text-foreground">manifest.json</span> - Extension manifest (MV3)</p>
+            <p><span className="text-foreground">popup.html</span> - Extension popup UI</p>
+            <p><span className="text-foreground">popup.css</span> - Popup styles</p>
+            <p><span className="text-foreground">popup.js</span> - Popup logic</p>
+            <p><span className="text-foreground">background.js</span> - Service worker for monitoring</p>
+            <p><span className="text-foreground">icons/</span> - Extension icons (16-128px)</p>
           </div>
         </div>
       </section>

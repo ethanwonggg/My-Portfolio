@@ -18,9 +18,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ethan Wong — Portfolio",
+  title: "Ethan Wong - Portfolio",
   description:
-    "Portfolio of Ethan Wong — software engineer, builder, and creative technologist.",
+    "Portfolio of Ethan Wong, software engineer, builder, and creative technologist.",
 };
 
 export default function RootLayout({

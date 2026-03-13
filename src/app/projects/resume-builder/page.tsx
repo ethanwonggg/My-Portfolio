@@ -70,15 +70,15 @@ const techStack = [
 const screenshots = [
   {
     src: "/projects/resume-builder/contact-panel.png",
-    alt: "Resume Builder — Contact editing panel",
+    alt: "Resume Builder - Contact editing panel",
     label: "Contact Editor",
     description: "Fill in your details with live preview updating on the right.",
   },
   {
     src: "/projects/resume-builder/design-panel.png",
-    alt: "Resume Builder — Design settings panel",
+    alt: "Resume Builder - Design settings panel",
     label: "Design Settings",
-    description: "Choose templates, fonts, and fine-tune typography.",
+    description: "Choose templates and fonts, and fine-tune typography.",
   },
 ]
 
@@ -126,7 +126,7 @@ export default function ResumeBuilder() {
             className={`transition-all duration-700 ease-out ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
           >
             <div className="flex items-center gap-3 mb-4">
-              <span className="text-muted-foreground text-xs font-mono tabular-nums">2025</span>
+              <span className="text-muted-foreground text-xs font-mono tabular-nums">2026</span>
               <span className="w-px h-3 bg-border" />
               <span className="text-muted-foreground text-xs font-mono">Web App</span>
             </div>
@@ -195,14 +195,14 @@ export default function ResumeBuilder() {
           <p className="text-foreground/90 text-lg leading-relaxed">
             As a computer science student I applied to a lot of roles with a
             pretty average resume. Most resume builders I tried felt clunky,
-            paywalled, or over-designed — so I decided to build my own and
+            paywalled, or over-designed, so I decided to build my own and
             tune it for what actually worked in my own applications.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             This is that tool: a single-page, ATS-friendly resume builder
             with tight typography and clean defaults. The preview updates
             live, the layout stays on one page, and the output is what I
-            personally send out to recruiters — no generic template look.
+            personally send out to recruiters. No generic template look.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             I also added an AI import workflow so you can go from raw
@@ -244,7 +244,7 @@ export default function ResumeBuilder() {
           Automatic Analysis
         </h2>
         <p className="text-muted-foreground text-sm leading-relaxed mb-8">
-          Hit analyse and get an instant breakdown of your resume — metrics
+          Hit analyse and get an instant breakdown of your resume: metrics
           scoring, quantification checks, ATS simulation, AI detectability,
           and diversity analysis, all in one panel.
         </p>
@@ -309,13 +309,13 @@ export default function ResumeBuilder() {
               step: "02",
               icon: Sparkles,
               title: "AI Import (optional)",
-              body: "Paste structured JSON into the AI Import tab. The importer parses it, maps it into the internal Zustand store, and fills every section — generating IDs and bullets automatically.",
+              body: "Paste structured JSON into the AI Import tab. The importer parses it, maps it into the internal Zustand store, and fills every section, generating IDs and bullets automatically.",
             },
             {
               step: "03",
               icon: Download,
               title: "Export for recruiters",
-              body: "Hit Export to generate a single-page PDF with clean, dark text on a white background. No graphics or tables — just what ATS systems and recruiters want to see.",
+              body: "Hit Export to generate a single-page PDF with clean, dark text on a white background. No graphics or tables, just what ATS systems and recruiters want to see.",
             },
           ].map((item) => (
             <div

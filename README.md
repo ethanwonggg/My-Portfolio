@@ -1,4 +1,4 @@
-# ethanwong.dev — Personal Portfolio
+# ethanwong.dev - Personal Portfolio
 
 My personal portfolio site, built to showcase my projects and give recruiters a quick sense of who I am and what I build.
 
@@ -6,9 +6,9 @@ Live at: *coming soon*
 
 ## Projects
 
-- **Piplup Pomodoro** — A Piplup-themed Pomodoro timer desktop app built with Electron, featuring hand-crafted pixel art sprites and animations made in Aseprite.
-- **Resume Builder** — A single-page, ATS-friendly resume builder with live preview, recruiter analysis tools, and an AI import workflow. Built with React, TypeScript, and Zustand.
-- **PokéDrop** — A Chrome extension that monitors Australian retailers for Pokémon card restocks and sends instant desktop notifications. Built with vanilla JS and Chrome Manifest V3 APIs.
+- **Piplup Pomodoro** - A Piplup-themed Pomodoro timer desktop app built with Electron, featuring hand-crafted pixel art sprites and animations made in Aseprite.
+- **Resume Builder** - A single-page, ATS-friendly resume builder with live preview, recruiter analysis tools, and an AI import workflow. Built with React, TypeScript, and Zustand.
+- **PokeDrop** - A Chrome extension that monitors Australian retailers for Pokemon card restocks and sends instant desktop notifications. Built with vanilla JS and Chrome Manifest V3 APIs.
 
 Each project has its own detail page with video demos, screenshots, features, and tech breakdowns.
 
@@ -43,7 +43,7 @@ src/
 │   └── projects/
 │       ├── piplup-pomodoro/    # Piplup Pomodoro detail page
 │       ├── resume-builder/     # Resume Builder detail page
-│       └── pokedrop/           # PokéDrop detail page
+│       └── pokedrop/           # PokeDrop detail page
 ├── components/
 │   ├── hero.tsx                # Hero section
 │   ├── navbar.tsx              # Fixed navigation bar
@@ -62,6 +62,6 @@ npm run build
 npm start
 ```
 
-## License
+## Licence
 
 MIT

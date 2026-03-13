@@ -19,12 +19,12 @@ const features = [
   {
     icon: Timer,
     title: "Pomodoro / Short / Long Break",
-    description: "Switch between focus modes via tabs with customizable durations.",
+    description: "Switch between focus modes via tabs with customisable durations.",
   },
   {
     icon: Settings,
-    title: "Customizable Durations",
-    description: "Set your own timer lengths — defaults to 25 / 5 / 15 minutes.",
+    title: "Customisable Durations",
+    description: "Set your own timer lengths, defaults to 25 / 5 / 15 minutes.",
   },
   {
     icon: Bell,
@@ -68,21 +68,21 @@ const techStack = [
 const screenshots = [
   {
     src: "/projects/piplup-pomodoro/pip-working.png",
-    alt: "Piplup Pomodoro — Focus mode",
+    alt: "Piplup Pomodoro - Focus mode",
     label: "Focus mode",
     description: "Piplup cheers you on during a Pomodoro session.",
   },
   {
     src: "/projects/piplup-pomodoro/pip-sleep.png",
-    alt: "Piplup Pomodoro — Long break",
+    alt: "Piplup Pomodoro - Long break",
     label: "Long break",
     description: "Piplup takes a nap during a long break.",
   },
   {
     src: "/projects/piplup-pomodoro/pip-settings.png",
-    alt: "Piplup Pomodoro — Settings panel",
+    alt: "Piplup Pomodoro - Settings panel",
     label: "Settings",
-    description: "Customize timer durations, sounds, and dark mode.",
+    description: "Customise timer durations, sounds, and dark mode.",
   },
 ]
 
@@ -117,7 +117,7 @@ export default function PiplupPomodoro() {
             className={`transition-all duration-700 ease-out ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
           >
             <div className="flex items-center gap-3 mb-4">
-              <span className="text-muted-foreground text-xs font-mono tabular-nums">2025</span>
+              <span className="text-muted-foreground text-xs font-mono tabular-nums">2026</span>
               <span className="w-px h-3 bg-border" />
               <span className="text-muted-foreground text-xs font-mono">Desktop App</span>
             </div>
@@ -132,7 +132,7 @@ export default function PiplupPomodoro() {
           <p
             className={`text-muted-foreground text-lg max-w-xl leading-relaxed transition-all duration-700 delay-200 ease-out ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
           >
-            A Piplup-themed Pomodoro timer desktop app — with hand-crafted pixel
+            A Piplup-themed Pomodoro timer desktop app with hand-crafted pixel
             art sprites and animations.
           </p>
 
@@ -185,19 +185,19 @@ export default function PiplupPomodoro() {
         <div className="space-y-4">
           <p className="text-foreground/90 text-lg leading-relaxed">
             My girlfriend needed to lock in and study, so I built her a
-            Piplup-themed Pomodoro Timer — complete with custom pixel art
+            Piplup-themed Pomodoro Timer, complete with custom pixel art
             sprites and animations made in Aseprite.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             The Piplup character changes based on what activity is happening:
             cheering you on during focus sessions, stretching during short
             breaks, and sleeping during long breaks. Each sprite was drawn and
-            animated frame-by-frame — this was super fun to make.
+            animated frame-by-frame. This was super fun to make.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             Built with Electron and vanilla JavaScript, the app runs natively
             on both macOS and Windows as a lightweight desktop app. No
-            frameworks, no bloat — just a clean, focused timer with a cute
+            frameworks, no bloat. Just a clean, focused timer with a cute
             companion.
           </p>
         </div>
@@ -236,7 +236,7 @@ export default function PiplupPomodoro() {
         </h2>
         <p className="text-muted-foreground text-sm leading-relaxed mb-8">
           Every sprite was hand-drawn and animated frame-by-frame in Aseprite.
-          Piplup reacts to what you&apos;re doing — working, resting, or celebrating.
+          Piplup reacts to what you&apos;re doing: working, resting, or celebrating.
         </p>
         <div className="rounded-xl border border-border/50 bg-secondary/30 p-8">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-8">
@@ -250,7 +250,7 @@ export default function PiplupPomodoro() {
                 <div className="w-24 h-24 mx-auto mb-3 rounded-xl overflow-hidden bg-[#d4eef7]/10 border border-border/30 flex items-center justify-center p-3 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#d4eef7]/20">
                   <img
                     src={sprite.src}
-                    alt={`Piplup — ${sprite.label}`}
+                    alt={`Piplup - ${sprite.label}`}
                     className="w-full h-full object-contain [image-rendering:pixelated]"
                   />
                 </div>
@@ -321,11 +321,11 @@ export default function PiplupPomodoro() {
         </h2>
         <div className="rounded-xl border border-border/50 bg-secondary/30 p-6 font-mono text-sm">
           <div className="space-y-1 text-muted-foreground">
-            <p><span className="text-foreground">main.js</span> &mdash; Electron main process, window setup, IPC</p>
-            <p><span className="text-foreground">renderer.js</span> &mdash; Timer logic, UI updates, settings</p>
-            <p><span className="text-foreground">index.html</span> &mdash; App layout and structure</p>
-            <p><span className="text-foreground">styles.css</span> &mdash; Layout and theming</p>
-            <p><span className="text-foreground">assets/</span> &mdash; Icons and Piplup GIFs</p>
+            <p><span className="text-foreground">main.js</span> - Electron main process, window setup, IPC</p>
+            <p><span className="text-foreground">renderer.js</span> - Timer logic, UI updates, settings</p>
+            <p><span className="text-foreground">index.html</span> - App layout and structure</p>
+            <p><span className="text-foreground">styles.css</span> - Layout and theming</p>
+            <p><span className="text-foreground">assets/</span> - Icons and Piplup GIFs</p>
           </div>
         </div>
       </section>
