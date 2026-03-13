@@ -16,21 +16,21 @@ export interface Project {
 const defaultProjects: Project[] = [
   {
     title: "Piplup Pomodoro",
-    description: "A Piplup-themed Pomodoro timer desktop app built with Electron.",
+    description: "Built my girlfriend a Pomodoro timer with custom pixel art sprites I drew in Aseprite.",
     year: "2026",
     link: "/projects/piplup-pomodoro",
     image: "/projects/piplup-pomodoro/pip-working.png",
   },
   {
     title: "Resume Builder",
-    description: "ATS-friendly resume builder with AI import and recruiter analysis tools.",
+    description: "Needed a resume that actually got callbacks, so I built my own builder from scratch.",
     year: "2026",
     link: "/projects/resume-builder",
     image: "/projects/resume-builder/contact-panel.png",
   },
   {
     title: "PokeDrop",
-    description: "Chrome extension that monitors Australian retailers for Pokemon card restocks.",
+    description: "Got tired of scalpers beating me to Pokemon card drops, so I built a Chrome extension to fight back.",
     year: "2026",
     link: "/projects/pokedrop",
     image: "/projects/pokedrop/retailers.png",
