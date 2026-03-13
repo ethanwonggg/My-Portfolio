@@ -1,23 +1,23 @@
-import { Code2, Lightbulb, Rocket } from "lucide-react";
+import { Palette, Lightbulb, Rocket } from "lucide-react";
 
 const highlights = [
   {
-    icon: Code2,
-    title: "Engineering",
+    icon: Lightbulb,
+    title: "Creative Problem Solving",
     description:
-      "Building robust, scalable software with modern frameworks and best practices.",
+      "I start with what people actually need, then work backwards to the code. Understanding the user is where the best solutions come from.",
   },
   {
-    icon: Lightbulb,
-    title: "Product Thinking",
+    icon: Palette,
+    title: "Design + Code",
     description:
-      "Approaching problems from the user's perspective to ship meaningful solutions.",
+      "I care about how things look and feel, not just how they work. Clean interfaces, tight typography, and polished interactions.",
   },
   {
     icon: Rocket,
-    title: "Shipping",
+    title: "Always Learning",
     description:
-      "Moving fast from idea to deployment: prototyping, iterating, and delivering.",
+      "From game dev to Chrome extensions to desktop apps, I'm always picking up new tools and pushing into unfamiliar territory.",
   },
 ];
 
@@ -30,14 +30,17 @@ export function About() {
 
       <div className="space-y-6 mb-16">
         <p className="text-foreground/90 text-lg leading-relaxed">
-          I&apos;m a student and builder with a deep interest in computer
-          science, software development, and product management. I love
-          turning ideas into real, working products.
+          I&apos;m a computer science student at Monash University with a
+          thing for building software that looks good and solves real
+          problems. I care a lot about what users actually need, not just
+          what&apos;s technically interesting, and I tend to gravitate towards
+          projects where I can blend code with design.
         </p>
         <p className="text-muted-foreground leading-relaxed">
-          Whether it&apos;s designing systems, writing code, or thinking
-          through user journeys, I care about craft at every level. I&apos;m
-          always looking for the next challenge that pushes me to grow.
+          Outside of uni I&apos;m usually picking up new technologies,
+          experimenting with game development, or building tools that scratch
+          my own itch. I like working across the full stack, from the
+          architecture down to the pixel-level details.
         </p>
       </div>
 

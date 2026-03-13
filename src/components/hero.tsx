@@ -36,9 +36,9 @@ export function Hero() {
         <p
           className={`text-muted-foreground text-lg sm:text-xl max-w-md leading-relaxed transition-all duration-700 delay-200 ease-out ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
         >
-          I build thoughtful digital experiences and tools. Passionate about
-          software engineering, product thinking, and shipping things that
-          matter.
+          I design and build software that people actually want to use.
+          Computer science student at Monash, driven by creativity, clean
+          design, and solving problems that matter.
         </p>
 
         <div
