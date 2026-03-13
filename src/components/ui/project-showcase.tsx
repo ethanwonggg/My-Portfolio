@@ -40,12 +40,12 @@ const defaultProjects: Project[] = [
     tags: ["Chrome MV3", "JavaScript"],
   },
   {
-    title: "Vertex",
-    description: "3D modelling toolkit for the web.",
-    year: "2023",
-    link: "#",
-    image: "https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?q=80&w=2574&auto=format&fit=crop",
-    tags: ["Three.js", "WebGL"],
+    title: "Clarity Checker",
+    description: "Kept seeing startups launch pages that buried their value prop, so I built a tool that scores them.",
+    year: "2026",
+    link: "/projects/clarity-checker",
+    image: "/projects/clarity-checker/hero.png",
+    tags: ["Next.js", "TypeScript", "Cheerio"],
   },
 ]
 

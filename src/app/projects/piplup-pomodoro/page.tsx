@@ -14,6 +14,7 @@ import {
   Palette,
   Settings,
 } from "lucide-react"
+import { ImageModal } from "@/components/ui/image-modal"
 
 const features = [
   {
@@ -210,21 +211,23 @@ export default function PiplupPomodoro() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
           {screenshots.map((shot) => (
-            <div key={shot.label} className="group">
-              <div className="relative rounded-xl overflow-hidden border border-border/50 bg-secondary/30 mb-3 transition-all duration-300 group-hover:border-border group-hover:shadow-lg group-hover:shadow-black/20">
-                <img
-                  src={shot.src}
-                  alt={shot.alt}
-                  className="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                />
+            <ImageModal key={shot.label} src={shot.src} alt={shot.alt} label={shot.label} description={shot.description}>
+              <div className="group">
+                <div className="relative rounded-xl overflow-hidden border border-border/50 bg-secondary/30 mb-3 transition-all duration-300 group-hover:border-border group-hover:shadow-lg group-hover:shadow-black/20">
+                  <img
+                    src={shot.src}
+                    alt={shot.alt}
+                    className="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                </div>
+                <h3 className="font-[family-name:var(--font-heading)] text-foreground text-sm font-medium">
+                  {shot.label}
+                </h3>
+                <p className="text-muted-foreground text-xs mt-0.5 leading-relaxed">
+                  {shot.description}
+                </p>
               </div>
-              <h3 className="font-[family-name:var(--font-heading)] text-foreground text-sm font-medium">
-                {shot.label}
-              </h3>
-              <p className="text-muted-foreground text-xs mt-0.5 leading-relaxed">
-                {shot.description}
-              </p>
-            </div>
+            </ImageModal>
           ))}
         </div>
       </section>
@@ -244,18 +247,20 @@ export default function PiplupPomodoro() {
               { src: "/projects/piplup-pomodoro/sprite-working.png", label: "Working" },
               { src: "/projects/piplup-pomodoro/sprite-happy.png", label: "Happy" },
               { src: "/projects/piplup-pomodoro/sprite-sleeping.png", label: "Sleeping" },
-              { src: "/projects/piplup-pomodoro/sprite-chudd.png", label: "Chudd" },
+              { src: "/projects/piplup-pomodoro/sprite-chudd.png", label: "Food Coma" },
             ].map((sprite) => (
-              <div key={sprite.label} className="text-center group">
-                <div className="w-24 h-24 mx-auto mb-3 rounded-xl overflow-hidden bg-[#d4eef7]/10 border border-border/30 flex items-center justify-center p-3 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#d4eef7]/20">
-                  <img
-                    src={sprite.src}
-                    alt={`Piplup - ${sprite.label}`}
-                    className="w-full h-full object-contain [image-rendering:pixelated]"
-                  />
+              <ImageModal key={sprite.label} src={sprite.src} alt={`Piplup - ${sprite.label}`} label={sprite.label} description={`Hand-drawn pixel art sprite - ${sprite.label} state`} size="small">
+                <div className="text-center group">
+                  <div className="w-24 h-24 mx-auto mb-3 rounded-xl overflow-hidden bg-[#d4eef7]/10 border border-border/30 flex items-center justify-center p-3 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#d4eef7]/20">
+                    <img
+                      src={sprite.src}
+                      alt={`Piplup - ${sprite.label}`}
+                      className="w-full h-full object-contain [image-rendering:pixelated]"
+                    />
+                  </div>
+                  <span className="text-xs text-muted-foreground font-mono">{sprite.label}</span>
                 </div>
-                <span className="text-xs text-muted-foreground font-mono">{sprite.label}</span>
-              </div>
+              </ImageModal>
             ))}
           </div>
           <div className="flex items-center justify-center mt-8 pt-6 border-t border-border/30">

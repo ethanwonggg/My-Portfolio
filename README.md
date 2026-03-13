@@ -9,6 +9,7 @@ Live at: *coming soon*
 - **Piplup Pomodoro** - A Piplup-themed Pomodoro timer desktop app built with Electron, featuring hand-crafted pixel art sprites and animations made in Aseprite.
 - **Resume Builder** - A single-page, ATS-friendly resume builder with live preview, recruiter analysis tools, and an AI import workflow. Built with React, TypeScript, and Zustand.
 - **PokeDrop** - A Chrome extension that monitors Australian retailers for Pokemon card restocks and sends instant desktop notifications. Built with vanilla JS and Chrome Manifest V3 APIs.
+- **Clarity Checker** - A lightweight tool that analyses startup landing pages and scores them on headline clarity, calls to action, and trust signals. Built with Next.js, TypeScript, and Cheerio.
 
 Each project has its own detail page with video demos, screenshots, features, and tech breakdowns.
 
@@ -43,7 +44,8 @@ src/
 │   └── projects/
 │       ├── piplup-pomodoro/    # Piplup Pomodoro detail page
 │       ├── resume-builder/     # Resume Builder detail page
-│       └── pokedrop/           # PokeDrop detail page
+│       ├── pokedrop/           # PokeDrop detail page
+│       └── clarity-checker/    # Clarity Checker detail page
 ├── components/
 │   ├── hero.tsx                # Hero section
 │   ├── navbar.tsx              # Fixed navigation bar
