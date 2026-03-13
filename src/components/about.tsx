@@ -1,4 +1,4 @@
-import { Palette, Lightbulb, Rocket } from "lucide-react";
+import { Palette, Lightbulb, Rocket, Gamepad2, GraduationCap, Wrench } from "lucide-react";
 
 const highlights = [
   {
@@ -19,6 +19,12 @@ const highlights = [
     description:
       "From game dev to Chrome extensions to desktop apps, I'm always picking up new tools and pushing into unfamiliar territory.",
   },
+];
+
+const currently = [
+  { icon: GraduationCap, text: "Studying Computer Science at Monash University" },
+  { icon: Gamepad2, text: "Exploring game development and interactive media" },
+  { icon: Wrench, text: "Building tools that solve problems I care about" },
 ];
 
 export function About() {
@@ -44,14 +50,14 @@ export function About() {
         </p>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-3 mb-16">
         {highlights.map((item) => (
           <div
             key={item.title}
-            className="group p-5 rounded-xl border border-border/50 bg-card/50 hover:bg-secondary/50 transition-all duration-300"
+            className="group p-5 rounded-xl border border-border/50 bg-card/30 hover:bg-secondary/50 hover:border-border transition-all duration-300"
           >
-            <item.icon className="w-5 h-5 text-muted-foreground mb-3 group-hover:text-foreground transition-colors" />
-            <h3 className="font-[family-name:var(--font-heading)] text-foreground text-sm font-medium mb-1">
+            <item.icon className="w-5 h-5 text-muted-foreground/60 mb-3 group-hover:text-foreground transition-colors duration-300" />
+            <h3 className="font-[family-name:var(--font-heading)] text-foreground text-sm font-medium mb-1.5">
               {item.title}
             </h3>
             <p className="text-muted-foreground text-xs leading-relaxed">
@@ -59,6 +65,18 @@ export function About() {
             </p>
           </div>
         ))}
+      </div>
+
+      <div className="rounded-xl border border-border/50 bg-secondary/20 p-6">
+        <h3 className="text-muted-foreground text-[10px] font-medium tracking-[0.2em] uppercase mb-4">Currently</h3>
+        <div className="space-y-3">
+          {currently.map((item) => (
+            <div key={item.text} className="flex items-center gap-3">
+              <item.icon className="w-4 h-4 text-muted-foreground/50 shrink-0" />
+              <span className="text-foreground/80 text-sm">{item.text}</span>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

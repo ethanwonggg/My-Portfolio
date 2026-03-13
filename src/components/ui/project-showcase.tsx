@@ -11,6 +11,7 @@ export interface Project {
   year: string
   link: string
   image: string
+  tags: string[]
 }
 
 const defaultProjects: Project[] = [
@@ -20,6 +21,7 @@ const defaultProjects: Project[] = [
     year: "2026",
     link: "/projects/piplup-pomodoro",
     image: "/projects/piplup-pomodoro/pip-working.png",
+    tags: ["Electron", "JavaScript", "Aseprite"],
   },
   {
     title: "Resume Builder",
@@ -27,6 +29,7 @@ const defaultProjects: Project[] = [
     year: "2026",
     link: "/projects/resume-builder",
     image: "/projects/resume-builder/contact-panel.png",
+    tags: ["React", "TypeScript", "Zustand"],
   },
   {
     title: "PokeDrop",
@@ -34,13 +37,15 @@ const defaultProjects: Project[] = [
     year: "2026",
     link: "/projects/pokedrop",
     image: "/projects/pokedrop/retailers.png",
+    tags: ["Chrome MV3", "JavaScript"],
   },
   {
     title: "Vertex",
-    description: "3D modeling toolkit for the web.",
+    description: "3D modelling toolkit for the web.",
     year: "2023",
     link: "#",
     image: "https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?q=80&w=2574&auto=format&fit=crop",
+    tags: ["Three.js", "WebGL"],
   },
 ]
 
@@ -63,8 +68,8 @@ export function ProjectShowcase({ projects = defaultProjects }: ProjectShowcaseP
 
     const animate = () => {
       setSmoothPosition((prev) => ({
-        x: lerp(prev.x, mousePosition.x, 0.15),
-        y: lerp(prev.y, mousePosition.y, 0.15),
+        x: lerp(prev.x, mousePosition.x, 0.12),
+        y: lerp(prev.y, mousePosition.y, 0.12),
       }))
       animationRef.current = requestAnimationFrame(animate)
     }
@@ -100,20 +105,21 @@ export function ProjectShowcase({ projects = defaultProjects }: ProjectShowcaseP
 
   return (
     <section id="work" ref={containerRef} onMouseMove={handleMouseMove} className="relative w-full max-w-2xl mx-auto px-6 py-16">
-      <h2 className="text-muted-foreground text-sm font-medium tracking-wide uppercase mb-8">Selected Work</h2>
+      <h2 className="text-muted-foreground text-sm font-medium tracking-wide uppercase mb-12">Selected Work</h2>
 
+      {/* Floating preview image */}
       <div
-        className="pointer-events-none fixed z-50 overflow-hidden rounded-xl shadow-2xl"
+        className="pointer-events-none fixed z-50 overflow-hidden rounded-2xl shadow-2xl shadow-black/30"
         style={{
           left: containerRef.current?.getBoundingClientRect().left ?? 0,
           top: containerRef.current?.getBoundingClientRect().top ?? 0,
-          transform: `translate3d(${smoothPosition.x + 20}px, ${smoothPosition.y - 100}px, 0)`,
+          transform: `translate3d(${smoothPosition.x + 24}px, ${smoothPosition.y - 120}px, 0)`,
           opacity: isVisible ? 1 : 0,
           scale: isVisible ? 1 : 0.8,
           transition: "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), scale 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
         }}
       >
-        <div className="relative w-[280px] h-[180px] bg-secondary rounded-xl overflow-hidden">
+        <div className="relative w-[300px] h-[200px] bg-secondary rounded-2xl overflow-hidden">
           {projects.map((project, index) => (
             <img
               key={project.title}
@@ -127,7 +133,7 @@ export function ProjectShowcase({ projects = defaultProjects }: ProjectShowcaseP
               }}
             />
           ))}
-          <div className="absolute inset-0 bg-gradient-to-t from-background/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
         </div>
       </div>
 
@@ -140,60 +146,89 @@ export function ProjectShowcase({ projects = defaultProjects }: ProjectShowcaseP
             onMouseEnter={() => handleMouseEnter(index)}
             onMouseLeave={handleMouseLeave}
           >
-            <div className="relative py-5 border-t border-border transition-all duration-300 ease-out">
+            <div className="relative py-6 border-t border-border/60 transition-all duration-300 ease-out">
               <div
                 className={`
-                  absolute inset-0 -mx-4 px-4 bg-secondary/50 rounded-lg
+                  absolute inset-0 -mx-4 px-4 bg-secondary/40 rounded-xl
                   transition-all duration-300 ease-out
-                  ${hoveredIndex === index ? "opacity-100 scale-100" : "opacity-0 scale-95"}
+                  ${hoveredIndex === index ? "opacity-100 scale-100" : "opacity-0 scale-[0.98]"}
                 `}
               />
 
               <div className="relative flex items-start justify-between gap-4">
-                <div className="flex-1 min-w-0">
-                  <div className="inline-flex items-center gap-2">
-                    <h3 className="font-[family-name:var(--font-heading)] text-foreground font-medium text-lg tracking-tight">
-                      <span className="relative">
-                        {project.title}
-                        <span
-                          className={`
-                            absolute left-0 -bottom-0.5 h-px bg-foreground
-                            transition-all duration-300 ease-out
-                            ${hoveredIndex === index ? "w-full" : "w-0"}
-                          `}
-                        />
-                      </span>
-                    </h3>
-
-                    <ArrowUpRight
-                      className={`
-                        w-4 h-4 text-muted-foreground
-                        transition-all duration-300 ease-out
-                        ${
-                          hoveredIndex === index
-                            ? "opacity-100 translate-x-0 translate-y-0"
-                            : "opacity-0 -translate-x-2 translate-y-2"
-                        }
-                      `}
-                    />
-                  </div>
-
-                  <p
+                <div className="flex items-start gap-4 flex-1 min-w-0">
+                  <span
                     className={`
-                      text-muted-foreground text-sm mt-1 leading-relaxed
-                      transition-all duration-300 ease-out
-                      ${hoveredIndex === index ? "text-foreground/70" : "text-muted-foreground"}
+                      text-[11px] font-mono text-muted-foreground/40 tabular-nums pt-1.5 w-5
+                      transition-colors duration-300
+                      ${hoveredIndex === index ? "text-foreground/50" : ""}
                     `}
                   >
-                    {project.description}
-                  </p>
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+
+                  <div className="flex-1 min-w-0">
+                    <div className="inline-flex items-center gap-2">
+                      <h3 className="font-[family-name:var(--font-heading)] text-foreground font-medium text-lg tracking-tight">
+                        <span className="relative">
+                          {project.title}
+                          <span
+                            className={`
+                              absolute left-0 -bottom-0.5 h-px bg-foreground
+                              transition-all duration-300 ease-out
+                              ${hoveredIndex === index ? "w-full" : "w-0"}
+                            `}
+                          />
+                        </span>
+                      </h3>
+
+                      <ArrowUpRight
+                        className={`
+                          w-4 h-4 text-muted-foreground
+                          transition-all duration-300 ease-out
+                          ${
+                            hoveredIndex === index
+                              ? "opacity-100 translate-x-0 translate-y-0"
+                              : "opacity-0 -translate-x-2 translate-y-2"
+                          }
+                        `}
+                      />
+                    </div>
+
+                    <p
+                      className={`
+                        text-muted-foreground text-sm mt-1.5 leading-relaxed
+                        transition-all duration-300 ease-out
+                        ${hoveredIndex === index ? "text-foreground/70" : "text-muted-foreground"}
+                      `}
+                    >
+                      {project.description}
+                    </p>
+
+                    <div
+                      className={`
+                        flex flex-wrap gap-1.5 mt-3
+                        transition-all duration-300 ease-out
+                        ${hoveredIndex === index ? "opacity-100 translate-y-0" : "opacity-60 translate-y-0"}
+                      `}
+                    >
+                      {project.tags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="px-2 py-0.5 rounded-md text-[10px] font-mono bg-secondary/80 text-muted-foreground border border-border/30"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
                 </div>
 
                 <span
                   className={`
-                    text-xs font-mono text-muted-foreground tabular-nums
+                    text-xs font-mono text-muted-foreground/50 tabular-nums pt-1.5
                     transition-all duration-300 ease-out
-                    ${hoveredIndex === index ? "text-foreground/60" : ""}
+                    ${hoveredIndex === index ? "text-foreground/50" : ""}
                   `}
                 >
                   {project.year}
@@ -203,7 +238,7 @@ export function ProjectShowcase({ projects = defaultProjects }: ProjectShowcaseP
           </a>
         ))}
 
-        <div className="border-t border-border" />
+        <div className="border-t border-border/60" />
       </div>
     </section>
   )
